@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+background-image: url(../imgs/war-conflict-landscape-with-soldiers-fighting.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+}
+
+img{
+    width: 100%;
+}
+
+h2{
+    color: rgb(250, 252, 252);
+}
+.card1{
+    width: 40%;
+    display: inline-block;
+    color: azure;
+    position: relative;
+    margin-right: 7px;
+    margin-top: 100px;
+    overflow: hidden;
+}
+
+.card1 img{
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+
+.layer{
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    text-align: center;
+    opacity: 0;
+    transition-duration: 0.5s ;
+
+}
+
+.card1:hover .layer{
+     opacity: 1;
+}
+
+
+button{
+        margin: 70px;
+        background-color: rgb(115, 63, 115);
+        color: aliceblue;
+        width: 150px;
+        height: 30px;
+        border-radius: 20px;
+        border: none;
+        font-weight: bolder;
+        transform: translateY(-300px);
+        transition: transform .5s;
+        transition-delay: 0.5s;
+}
+
+.header{
+    background-color: rgb(115, 63, 115);
+}
+
+.footer{
+    background-color: rgba(0, 0, 0, 0.594);
+    height: 200px;
+    transform: translateX(700px);
+    transition: transform .5s ease;
+    transition-delay: 0.5s;
+    position: relative;
+}
+
+p{
+    margin-top: 10px;
+}
+
+.cards{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.card1:hover button {
+    transform: translateY(0);
+}
+
+.card1:hover img {
+    transform: scale(1.2);
+}
+
+.card1 img{
+    transition: all 0.5s ease;
+}
+
+.card1:hover .footer {
+    transform: translateX(0);
+}
+
+.card2{
+    width: 40%;
+    display: inline-block;
+    color: azure;
+    position: relative;
+    margin-right: 7px;
+    margin-top: 100px;
+    overflow: hidden;
+}
+
+.card2 img{
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+
+.layer2{
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    text-align: center;
+    opacity: 0;
+    transition-duration: 0.5s ;
+
+}
+
+.card2:hover .layer2{
+     opacity: 1;
+}
+
+.footer2{
+    background-color: rgba(0, 0, 0, 0.594);
+    height: 200px;
+    transform: translateY(700px);
+    transition: transform .5s ease;
+    transition-delay: 0.5s;
+    position: relative;
+}
+.card2:hover button {
+    transform: translateY(0);
+}
+
+.card2:hover img {
+    transform: scale(1.3);
+}
+
+.card2 img{
+    transition: all 0.5s ease;
+}
+
+.card2:hover .footer2 {
+    transform: translateX(0);
+}
